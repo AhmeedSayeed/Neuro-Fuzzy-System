@@ -22,13 +22,25 @@ class TrainingConfig:
         error_threshold: Optional[float] = None,
         random_seed: Optional[int] = None,
     ) -> None:
-        pass
+        self.learning_rate = learning_rate
+        self.epochs = epochs
+        self.batch_size = batch_size
+        self.loss = loss
+        self.error_threshold = error_threshold
+        self.random_seed = random_seed
 
     def to_dict(self) -> dict:
         """Serialize configuration parameters to a dictionary."""
-        pass
+        return {
+            "learning_rate": self.learning_rate,
+            "epochs": self.epochs,
+            "batch_size": self.batch_size,
+            "loss": self.loss,
+            "error_threshold": self.error_threshold,
+            "random_seed": self.random_seed,
+        }
 
     @classmethod
     def from_dict(cls, data: dict) -> "TrainingConfig":
         """Reconstruct a TrainingConfig instance from a dictionary."""
-        pass
+        return cls(**data)
