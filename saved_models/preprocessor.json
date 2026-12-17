@@ -1,0 +1,67 @@
+{
+  "feature_names": [
+    "temperature",
+    "humidity",
+    "wind_speed",
+    "visibility",
+    "solar_radiation",
+    "rainfall",
+    "snowfall",
+    "hour_sin",
+    "hour_cos",
+    "season_winter",
+    "season_spring",
+    "season_summer",
+    "season_autumn",
+    "is_holiday",
+    "is_functioning_day"
+  ],
+  "continuous_weather_features": [
+    "temperature",
+    "humidity",
+    "wind_speed",
+    "visibility",
+    "solar_radiation",
+    "rainfall",
+    "snowfall"
+  ],
+  "season_categories": [
+    "Winter",
+    "Spring",
+    "Summer",
+    "Autumn"
+  ],
+  "feature_scaler": {
+    "scaled_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "mean": [
+      13.075686274509803,
+      58.19509803921569,
+      1.7080065359477123,
+      1429.671568627451,
+      0.5649297385620915,
+      0.12491830065359477,
+      0.07527777777777778
+    ],
+    "std": [
+      11.72318398856219,
+      20.2793362622832,
+      1.0306866547838087,
+      613.296693525814,
+      0.8641879116820121,
+      0.8571641531714211,
+      0.4209523764414011
+    ]
+  },
+  "target_scaler": {
+    "min": 0.0,
+    "max": 3556.0
+  }
+}
