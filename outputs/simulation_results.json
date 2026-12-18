@@ -1,0 +1,29 @@
+{
+  "no_rebalancing": {
+    "policy_name": "no_rebalancing",
+    "total_days": 54,
+    "total_hours": 1296,
+    "total_unmet_demand": 14048.650000000007,
+    "total_truck_dispatches": 0,
+    "stockout_hours": 1240,
+    "avg_inventory_ratio": 0.09724151234567904
+  },
+  "fixed_threshold": {
+    "policy_name": "fixed_threshold",
+    "total_days": 54,
+    "total_hours": 1296,
+    "total_unmet_demand": 916.8850000000001,
+    "total_truck_dispatches": 463,
+    "stockout_hours": 160,
+    "avg_inventory_ratio": 32.789226466049364
+  },
+  "neuro_fuzzy": {
+    "policy_name": "neuro_fuzzy",
+    "total_days": 54,
+    "total_hours": 1296,
+    "total_unmet_demand": 678.26,
+    "total_truck_dispatches": 496,
+    "stockout_hours": 143,
+    "avg_inventory_ratio": 29.46731288580245
+  }
+}
